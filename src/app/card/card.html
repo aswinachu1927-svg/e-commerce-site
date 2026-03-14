@@ -1,0 +1,14 @@
+<br>
+<div class="product-card">
+  <div class="product-image">
+    <img src="{{item.image}}" alt="{{item.title}}">
+    <div class="product-overlay">
+      <p class="product-description">{{item.description}}</p>
+    </div>
+  </div>
+  <div class="product-body">
+    <h5 class="product-title">{{item.title}}</h5>
+    <p class="product-price">${{item.price}}</p>
+    <button [routerLink]="['/Details', item.id]" class="btn btn-secondary">View Details</button>
+  </div>
+</div>

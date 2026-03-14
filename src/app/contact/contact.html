@@ -1,0 +1,42 @@
+
+<div class="container">
+  <h1>Contact Us</h1>
+  <p class="subtitle">We'd love to hear from you!</p>
+  
+  <form id="contactForm">
+    <div class="form-group">
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="form-group">
+      <label for="orderId">Order Number</label>
+      <input type="text" id="orderId" name="orderId" placeholder="Optional">
+    </div>
+
+    <div class="form-group">
+      <label for="topic">Topic *</label>
+      <select id="topic" name="topic" required>
+        <option value="">Select a topic</option>
+        <option value="order-status">Order status</option>
+        <option value="returns">Returns &amp; refunds</option>
+        <option value="product-question">Product question</option>
+        <option value="technical">Website / technical issue</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" required></textarea>
+    </div>
+
+    <button type="submit" id="submitBtn">Submit</button>
+    <div id="responseMessage" class="message"></div>
+  </form>
+</div>
